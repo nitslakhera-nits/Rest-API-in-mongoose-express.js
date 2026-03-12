@@ -1,0 +1,45 @@
+/* Header css */
+.navbar {
+    height: 60px;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.nav-link {
+    color: #dcdcdc !important;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Footer css */
+
+.footer {
+    background-color: #212529;
+}
+
+.footer-link {
+    color: #adb5bd;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+}
+
+.social-icon {
+    font-size: 1.3rem;
+    color: #adb5bd;
+    margin-right: 12px;
+}
+
+.social-icon:hover {
+    color: #ffffff;
+}
+
